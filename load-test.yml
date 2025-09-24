@@ -1,0 +1,9 @@
+config:
+  target: "http://localhost:3000"
+  phases:
+    - duration: 60       # run for 60 seconds
+      arrivalRate: 50    # 50 requests per second
+scenarios:
+  - flow:
+      - get:
+          url: "/job"
